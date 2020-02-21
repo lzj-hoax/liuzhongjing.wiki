@@ -1,0 +1,1 @@
+Public Domain. 公有领域
